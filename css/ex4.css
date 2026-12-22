@@ -55,7 +55,7 @@ nav{
     top:0;
     z-index: 1000000;
 
-    background: rgba(252, 243, 0, 1);
+    background: rgb(255, 252, 176);
     display: flex;
     justify-content:center;
 }
